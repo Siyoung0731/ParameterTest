@@ -29,10 +29,9 @@
 	  <li><a href="/temp8/hello/123">temp8으로 값 전송</a></li>
 	  <li><a href="/temp9/hello/123">temp9으로 값 전송</a></li>
 	  <li><a href="/temp10/hello/123">temp10으로 값 전송</a></li>
+	  <li><a href="/temp11/csy">temp11로 값 전송</a></li>
 	
 	</ul>
-	
-	
 </body>
 </html>
 
